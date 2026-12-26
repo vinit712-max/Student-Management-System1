@@ -1,0 +1,13 @@
+# Compiled program files
+*.exe
+*.out
+*.o
+
+# Runtime student data (created when the program runs)
+students.txt
+students_temp.txt
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
